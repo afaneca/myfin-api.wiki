@@ -11,7 +11,7 @@ DATABASE_URL="mysql://${DB_USER}:${DB_PW}@localhost:${DB_PORT}/${DB_TABLE}?schem
 LOGGING="false" # THINK TWICE ABOUT ENABLING IN PROD
 BYPASS_SESSION_CHECK="false" # DO NOT ENABLE IN PROD
 ENABLE_USER_SIGNUP="false"
-PORT # optional; defines the port where the app will be running (defaults to `3001`)
+PORT=3001 # optional; defines the port where the app will be running (defaults to `3001`)
 ````
 4. Install the required dependencies:
 ```sh
