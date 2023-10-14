@@ -29,7 +29,7 @@ npm run start
 You can also run the project through tools like `pm2`, using `/dist/server.js` (after compiling the code) as the entry point for the app.
 
 
-Now, you're ready to setup and connect your api instance to the frontend of your choosing (you can find the android app [here](https://github.com/afaneca/myfin-android) and the web app [here](https://github.com/afaneca/myfin))
+Now, you're ready to setup and connect your api instance to the frontend of your choosing (you can find the android app [here](https://github.com/afaneca/myfin-android) and the web app [here](https://github.com/afaneca/myfin))!
 
 # Updating
 1. Replace the old version of the project files withe the updates ones:
