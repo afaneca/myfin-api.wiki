@@ -1,3 +1,7 @@
+# Starting point
+MyFin is a **self-hosted** solution. That means that in order for you to use the frontends ([android](https://github.com/afaneca/myfin-android) or [web](https://github.com/afaneca/myfin)) you need to first setup and launch your own instance of the [API](https://github.com/afaneca/myfin) in your own server. You can find instructions on how to do that in [the wiki](https://github.com/afaneca/myfin-api/wiki/Getting-started).
+
+
 # Initial Setup
 1. Upload this project into your server (using `git clone` is the recommended path)
 2. Create a new mysql table (and corresponding user). Save those credentials for the next step
