@@ -10,7 +10,7 @@ DB_PW=XYZ
 DB_PORT=1234
 DATABASE_URL="mysql://${DB_USER}:${DB_PW}@localhost:${DB_PORT}/${DB_TABLE}?schema=public"
 
-# EMAIL
+# EMAIL (Optional, used for the password recovery flow)
 SMTP_HOST="XYZ"
 SMTP_PORT=465
 SMTP_SECURE=true
