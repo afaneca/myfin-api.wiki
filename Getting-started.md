@@ -3,14 +3,25 @@
 2. Create a new mysql table (and corresponding user). Save those credentials for the next step
 3. Create `.env` file in the root directory with the following structure (you can use `.env.example` as a starting point):
 ````sh
-DB_TABLE="XYZ"
-DB_USER="XYZ"
-DB_PW="XYZ"
-DB_PORT="XYZ"
+# DB
+DB_TABLE=XYZ
+DB_USER=XYZ
+DB_PW=XYZ
+DB_PORT=1234
 DATABASE_URL="mysql://${DB_USER}:${DB_PW}@localhost:${DB_PORT}/${DB_TABLE}?schema=public"
+
+# EMAIL
+SMTP_HOST="XYZ"
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER="XYZ"
+SMTP_PASSWORD="XYZ"
+SMTP_FROM="xyz@xyz.com"
+
+# CUSTOM OPTIONS
 LOGGING="false" # THINK TWICE ABOUT ENABLING IN PROD
 BYPASS_SESSION_CHECK="false" # DO NOT ENABLE IN PROD
-ENABLE_USER_SIGNUP="false"
+ENABLE_USER_SIGNUP=true
 PORT=3001 # optional; defines the port where the app will be running (defaults to `3001`)
 ````
 4. Install the required dependencies:
