@@ -8,7 +8,7 @@ git clone https://github.com/afaneca/myfin-api
 2. Create `.env` file in the root directory with the following structure (you can use `.env.example` as a starting point):
 ````sh
 # DB
-DB_TABLE=XYZ # a new DB table will be created with this name if it doesn't exist already
+DB_TABLE=XYZ # a new DB will be created with this name if it doesn't exist already
 DB_USER=XYZ
 DB_PW=XYZ
 DB_PORT=1234
