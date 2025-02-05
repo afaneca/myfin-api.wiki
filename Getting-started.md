@@ -1,10 +1,14 @@
 # Initial Setup
 1. Upload this project into your server (using `git clone` is the recommended path)
-2. Create a new mysql table (and corresponding user). Save those credentials for the next step
-3. Create `.env` file in the root directory with the following structure (you can use `.env.example` as a starting point):
+
+````sh
+git clone https://github.com/afaneca/myfin-api
+````
+
+2. Create `.env` file in the root directory with the following structure (you can use `.env.example` as a starting point):
 ````sh
 # DB
-DB_TABLE=XYZ
+DB_TABLE=XYZ # a new DB table will be created with this name if it doesn't exist already
 DB_USER=XYZ
 DB_PW=XYZ
 DB_PORT=1234
@@ -24,15 +28,15 @@ BYPASS_SESSION_CHECK="false" # DO NOT ENABLE IN PROD
 ENABLE_USER_SIGNUP=true
 PORT=3001 # optional; defines the port where the app will be running (defaults to `3001`)
 ````
-4. Install the required dependencies:
+3. Install the required dependencies:
 ```sh
-npm install
+npm ci
 ```
-5. Generate the DB schema:
+4. Generate the DB schema:
 ````sh
 npm run db:deploy
 ````
-6. Run the NodeJS project:
+5. Run the NodeJS project:
 ````sh
 npm run start
 ````
@@ -49,7 +53,7 @@ git pull
 ````
 2. Update the dependencies
 ````sh
-npm install
+npm ci
 ````
 3. Update the DB schema:
 ````sh
