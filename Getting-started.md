@@ -1,4 +1,21 @@
-# Initial Setup
+You can get started using MyFin in one of 2 ways:
+- Through Docker or Docker Compose
+- Manually installing the api and frontend in your web server/machine
+
+# Docker
+We provide the following docker images:
+- [myfin-api](https://github.com/afaneca/myfin-api/pkgs/container/myfin-api) - docker image for the API, hosted by [ghcr.io](ghcr.io)
+- [myfin](https://github.com/afaneca/myfin/pkgs/container/myfin) - docker image for the web frontend, hosted by [ghcr.io](ghcr.io)
+
+We also maintain a [docker-compose config](https://github.com/afaneca/myfin/blob/master/docker-compose.yml) you can use to bootstrap the whole platform (api + web) by simply running:
+
+````sh
+docker compose up
+````
+
+
+# Manual installation
+## Initial Setup
 1. Upload this project into your server (using `git clone` is the recommended path)
 
 ````sh
@@ -46,7 +63,7 @@ You can also run the project through tools like `pm2`, using `/dist/server.js` (
 
 Now, you're ready to setup and connect your api instance to the frontend of your choosing (you can find the android app [here](https://github.com/afaneca/myfin-android) and the web app [here](https://github.com/afaneca/myfin))!
 
-# Updating
+## Updating
 1. Replace the old version of the project files withe the updates ones:
 ````sh
 git pull
