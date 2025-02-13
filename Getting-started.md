@@ -28,8 +28,9 @@ git clone https://github.com/afaneca/myfin-api
 DB_NAME=XYZ # a new DB will be created with this name if it doesn't exist already
 DB_USER=XYZ
 DB_PW=XYZ
+DB_HOST=localhost
 DB_PORT=1234
-DATABASE_URL="mysql://${DB_USER}:${DB_PW}@localhost:${DB_PORT}/${DB_NAME}?schema=public"
+DATABASE_URL="mysql://${DB_USER}:${DB_PW}@${DB_HOST}:${DB_PORT}/${DB_NAME}?schema=public"
 
 # EMAIL (Optional, used for the password recovery flow)
 SMTP_HOST="XYZ"
