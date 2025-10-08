@@ -1,1 +1,1 @@
-The wiki has been moved [here](https://myfinbudget.com/docs).
+The wiki has been moved [here](https://myfinbudget.com/docs/intro).
